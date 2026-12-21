@@ -12,7 +12,13 @@
     h1 { color: #2C2F6F; margin: 16px 0 4px; } a { color: #2C2F6F; }
     img { border-radius: 22px; }
     .tag { color: #8A6A12; font-weight: 600; margin-top: 0; }
-    @media (prefers-color-scheme: dark) { body { background: #13131D; color: #E8E6F0; } h1, a { color: #BFC2FF; } .tag { color: #C9A646; } }
+    .btn { display: inline-block; padding: 12px 20px; margin: 4px 8px 4px 0; border-radius: 12px;
+      background: #2C2F6F; color: #fff !important; text-decoration: none; font-weight: 600; }
+    .btn.alt { background: transparent; color: #2C2F6F !important; border: 2px solid #2C2F6F; }
+    .small { font-size: 0.9em; opacity: 0.85; }
+    h2 { color: #2C2F6F; margin-top: 2em; }
+    @media (prefers-color-scheme: dark) { body { background: #13131D; color: #E8E6F0; } h1, h2, a { color: #BFC2FF; } .tag { color: #C9A646; }
+      .btn { background: #BFC2FF; color: #13131D !important; } .btn.alt { background: transparent; color: #BFC2FF !important; border-color: #BFC2FF; } }
   </style>
 </head>
 <body>
@@ -21,7 +27,23 @@
   <p class="tag">Bible promises for every need</p>
   <p>Find, listen to and confess God's promises for the issues of life: health, provision,
     family, protection, peace and more. Lambano works offline and collects no personal data.</p>
-  <p><a href="https://apps.microsoft.com/detail/9PGDL6W417KB">Get it from Microsoft Store</a></p>
+  <p>Free to download.</p>
+  <p>
+    <a class="btn" href="https://github.com/JosephWalusimbi-eng/lambano-site/releases/latest/download/Lambano-android.apk">Download for Android</a>
+    <a class="btn alt" href="https://apps.microsoft.com/detail/9PGDL6W417KB">Get it on Microsoft Store</a>
+  </p>
+  <p class="small">Android download: about 20&nbsp;MB, for most phones from the last several years.
+    If it will not install on an older phone, use the
+    <a href="https://github.com/JosephWalusimbi-eng/lambano-site/releases/latest/download/Lambano-android-universal.apk">version for all phones</a> (about 53&nbsp;MB).</p>
+
+  <h2>Installing on Android</h2>
+  <ol>
+    <li>Tap <strong>Download for Android</strong> and wait for it to finish.</li>
+    <li>Open the downloaded file (from your notifications or the Downloads folder).</li>
+    <li>If your phone asks, allow your browser to install apps, then tap <strong>Install</strong>.</li>
+  </ol>
+  <p class="small">Lambano asks for no special permissions and collects no personal data.</p>
+
   <p><a href="privacy.html">Privacy policy</a></p>
   <p>Made by Arapai Technologies International Limited, Uganda.<br>
     Contact: <a href="mailto:arapaigroup@gmail.com">arapaigroup@gmail.com</a></p>
